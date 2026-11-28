@@ -15,7 +15,7 @@ ignoreErrors = ["error-disable-taxonomy"]
 [params]
   description = "Notes from a small life."
   favicon = "images/favicon.png"
-  images = ["images/share.png"]
+  images = ["images/share.jpg"]
   title = "Counting Beans"
   enablePostNavigator = true
   dateFormat = "Jan 2006"
